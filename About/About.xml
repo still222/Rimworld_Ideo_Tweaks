@@ -2,9 +2,10 @@
 <ModMetaData>
 	<name>StK Ideo Tweaks</name>
 	<author>stk</author>
-    <modVersion>v2.0.3</modVersion>
+    <modVersion>v7.0.5</modVersion>
 	<supportedVersions>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<packageId>stk.ideotweaks</packageId>
 	<description>

@@ -22,20 +22,3 @@ public static class Patch_ExpectationsUtility_CurrentExpectationFor
 	}
 
 }
-
-[HarmonyPatch(typeof(ThoughtWorker_ExpectationsSlave), nameof(ThoughtWorker_ExpectationsSlave.CurrentStateInternal))]
-public static class Patch_ExpectationsSlave_CurrentStateInternal
-{
-	private static int GetThoughtStageForExpectationOppressed(ExpectationDef expectation)
-	{
-		if (expectation == ExpectationDefOf.ExtremelyLow)
-			return 0;
-		if (expectation == ExpectationDefOf.VeryLow)
-			return 1;
-
-		return 3;
-	}
-
-	// Transplier
-
-}
